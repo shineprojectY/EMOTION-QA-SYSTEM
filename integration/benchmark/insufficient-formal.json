@@ -1,0 +1,77 @@
+[
+  {
+    "id": "Q26",
+    "status": "INSUFFICIENT_EVIDENCE",
+    "passed": true,
+    "notice": "证据不足。请以学校业务系统或最新通知为准。",
+    "candidate_ids": [
+      "add_007a8df57601955e383587e1cb3823bc_p329_01",
+      "add_afd030998fdaff66c69d866bdbe669c1_p306_00",
+      "doc02_p263_00",
+      "add_007a8df57601955e383587e1cb3823bc_p372_00",
+      "doc07_p004_02"
+    ],
+    "generation_ms": 0,
+    "cloud_called": false
+  },
+  {
+    "id": "Q27",
+    "status": "INSUFFICIENT_EVIDENCE",
+    "passed": true,
+    "notice": "证据不足。请以学校业务系统或最新通知为准。",
+    "candidate_ids": [
+      "doc07_p004_01",
+      "doc07_p004_00",
+      "doc07_p003_02",
+      "doc07_p007_02",
+      "doc07_p005_00"
+    ],
+    "generation_ms": 0,
+    "cloud_called": false
+  },
+  {
+    "id": "Q28",
+    "status": "INSUFFICIENT_EVIDENCE",
+    "passed": true,
+    "notice": "证据不足。请以学校业务系统或最新通知为准。",
+    "candidate_ids": [
+      "add_afd030998fdaff66c69d866bdbe669c1_p613_01",
+      "doc02_p020_01",
+      "doc02_p013_02",
+      "add_afd030998fdaff66c69d866bdbe669c1_p124_00",
+      "doc02_p130_02"
+    ],
+    "generation_ms": 0,
+    "cloud_called": false
+  },
+  {
+    "id": "Q29",
+    "status": "INSUFFICIENT_EVIDENCE",
+    "passed": true,
+    "notice": "证据不足。请以学校业务系统或最新通知为准。",
+    "candidate_ids": [
+      "doc02_p235_00",
+      "add_007a8df57601955e383587e1cb3823bc_p174_00",
+      "doc07_p004_01",
+      "doc01_p138_01",
+      "doc07_p004_00"
+    ],
+    "generation_ms": 0,
+    "cloud_called": false
+  },
+  {
+    "id": "Q30",
+    "status": "INSUFFICIENT_EVIDENCE",
+    "passed": true,
+    "notice": "证据不足。请以学校业务系统或最新通知为准。",
+    "candidate_ids": [
+      "doc07_p004_00",
+      "doc07_p004_01",
+      "doc07_p008_02",
+      "doc07_p008_03",
+      "doc07_p009_02"
+    ],
+    "generation_ms": 0,
+    "cloud_called": false
+  }
+]

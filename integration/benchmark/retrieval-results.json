@@ -1,0 +1,2987 @@
+{
+  "metadata": {
+    "collection": "kb_chunks_r_ee8224e8a5a2",
+    "backend": "local",
+    "dimension": 512,
+    "model": "BAAI/bge-m3",
+    "local_model": "./models/bge-small-zh-v1.5",
+    "cases_sha256": "bdaf67de638e93f12e8d54080063fdf5007c021d725ec4491f639e3f747814fe",
+    "documents": [
+      {
+        "doc_id": "add_007a8df57601955e383587e1cb3823bc",
+        "source": "改变心理学的40项研究.pdf",
+        "chunks": 904
+      },
+      {
+        "doc_id": "add_afd030998fdaff66c69d866bdbe669c1",
+        "source": "发展心理学(林崇德).pdf",
+        "chunks": 1509
+      },
+      {
+        "doc_id": "doc01",
+        "source": "《实验心理学》杨治良.pdf",
+        "chunks": 1050
+      },
+      {
+        "doc_id": "doc02",
+        "source": "《教育心理学》.pdf",
+        "chunks": 804
+      },
+      {
+        "doc_id": "doc03",
+        "source": "亲密关系第5版（美）罗兰·米勒.pdf",
+        "chunks": 1
+      },
+      {
+        "doc_id": "doc04",
+        "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+        "chunks": 30
+      },
+      {
+        "doc_id": "doc05",
+        "source": "压力之下，择要事为之：图解指南.pdf",
+        "chunks": 56
+      },
+      {
+        "doc_id": "doc07",
+        "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+        "chunks": 37
+      },
+      {
+        "doc_id": "doc08",
+        "source": "心理学与生活.pdf",
+        "chunks": 608
+      }
+    ],
+    "collection_rows": 4999
+  },
+  "metrics": {
+    "dense": {
+      "hit_at_5": 24,
+      "total": 25,
+      "mrr_at_5": 0.71
+    },
+    "bm25": {
+      "hit_at_5": 24,
+      "total": 25,
+      "mrr_at_5": 0.8
+    },
+    "hybrid": {
+      "hit_at_5": 25,
+      "total": 25,
+      "mrr_at_5": 0.8166666666666668
+    }
+  },
+  "cases": [
+    {
+      "id": "Q01",
+      "question": "做心理物理实验时，绝对阈限和差别阈限分别让被试作哪种简单判断？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc01_p137_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 137
+            },
+            {
+              "chunk_id": "doc01_p113_02",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 113
+            },
+            {
+              "chunk_id": "doc01_p124_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 124
+            },
+            {
+              "chunk_id": "doc01_p114_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 114
+            },
+            {
+              "chunk_id": "doc01_p122_02",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 122
+            }
+          ],
+          "first_gold_rank": 4
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc01_p119_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 119
+            },
+            {
+              "chunk_id": "doc01_p137_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 137
+            },
+            {
+              "chunk_id": "doc01_p114_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 114
+            },
+            {
+              "chunk_id": "doc01_p122_02",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 122
+            },
+            {
+              "chunk_id": "doc01_p123_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 123
+            }
+          ],
+          "first_gold_rank": 3
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc01_p137_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 137
+            },
+            {
+              "chunk_id": "doc01_p114_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 114
+            },
+            {
+              "chunk_id": "doc01_p122_02",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 122
+            },
+            {
+              "chunk_id": "doc01_p124_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 124
+            },
+            {
+              "chunk_id": "doc01_p119_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 119
+            }
+          ],
+          "first_gold_rank": 2
+        }
+      }
+    },
+    {
+      "id": "Q02",
+      "question": "为什么测感觉阈限时不能只测一次？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc01_p113_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 113
+            },
+            {
+              "chunk_id": "doc01_p114_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 114
+            },
+            {
+              "chunk_id": "doc01_p162_03",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 162
+            },
+            {
+              "chunk_id": "doc01_p121_02",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 121
+            },
+            {
+              "chunk_id": "doc01_p113_02",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 113
+            }
+          ],
+          "first_gold_rank": 2
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc01_p137_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 137
+            },
+            {
+              "chunk_id": "doc01_p124_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 124
+            },
+            {
+              "chunk_id": "doc01_p140_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 140
+            },
+            {
+              "chunk_id": "doc01_p275_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 275
+            },
+            {
+              "chunk_id": "doc01_p125_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 125
+            }
+          ],
+          "first_gold_rank": null
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc01_p114_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 114
+            },
+            {
+              "chunk_id": "doc01_p125_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 125
+            },
+            {
+              "chunk_id": "doc01_p137_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 137
+            },
+            {
+              "chunk_id": "doc01_p124_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 124
+            },
+            {
+              "chunk_id": "doc01_p137_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 137
+            }
+          ],
+          "first_gold_rank": 1
+        }
+      }
+    },
+    {
+      "id": "Q03",
+      "question": "用平均差误法怎样从多次调整结果算出绝对阈限？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc01_p120_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 120
+            },
+            {
+              "chunk_id": "doc01_p120_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 120
+            },
+            {
+              "chunk_id": "doc01_p119_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 119
+            },
+            {
+              "chunk_id": "doc01_p115_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 115
+            },
+            {
+              "chunk_id": "doc01_p120_02",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 120
+            }
+          ],
+          "first_gold_rank": 2
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc01_p120_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 120
+            },
+            {
+              "chunk_id": "doc01_p120_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 120
+            },
+            {
+              "chunk_id": "doc01_p111_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 111
+            },
+            {
+              "chunk_id": "doc01_p121_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 121
+            },
+            {
+              "chunk_id": "doc01_p125_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 125
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc01_p120_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 120
+            },
+            {
+              "chunk_id": "doc01_p120_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 120
+            },
+            {
+              "chunk_id": "doc01_p119_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 119
+            },
+            {
+              "chunk_id": "doc01_p125_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 125
+            },
+            {
+              "chunk_id": "doc01_p119_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 119
+            }
+          ],
+          "first_gold_rank": 1
+        }
+      }
+    },
+    {
+      "id": "Q04",
+      "question": "量规用来测两点阈时，需怎样接触皮肤，单次最多接触几秒？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc01_p358_02",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 358
+            },
+            {
+              "chunk_id": "doc01_p030_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 30
+            },
+            {
+              "chunk_id": "doc01_p122_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 122
+            },
+            {
+              "chunk_id": "doc01_p122_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 122
+            },
+            {
+              "chunk_id": "doc01_p114_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 114
+            }
+          ],
+          "first_gold_rank": 2
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc01_p358_02",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 358
+            },
+            {
+              "chunk_id": "doc01_p030_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 30
+            },
+            {
+              "chunk_id": "doc01_p359_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 359
+            },
+            {
+              "chunk_id": "doc01_p029_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 29
+            },
+            {
+              "chunk_id": "doc01_p359_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 359
+            }
+          ],
+          "first_gold_rank": 2
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc01_p358_02",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 358
+            },
+            {
+              "chunk_id": "doc01_p030_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 30
+            },
+            {
+              "chunk_id": "doc01_p359_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 359
+            },
+            {
+              "chunk_id": "doc01_p122_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 122
+            },
+            {
+              "chunk_id": "doc01_p122_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 122
+            }
+          ],
+          "first_gold_rank": 2
+        }
+      }
+    },
+    {
+      "id": "Q05",
+      "question": "学习动机系统的两个基本成分是什么？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc02_p059_01",
+              "source": "《教育心理学》.pdf",
+              "page": 59
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p317_00",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 317
+            },
+            {
+              "chunk_id": "doc02_p060_00",
+              "source": "《教育心理学》.pdf",
+              "page": 60
+            },
+            {
+              "chunk_id": "doc02_p057_00",
+              "source": "《教育心理学》.pdf",
+              "page": 57
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p285_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 285
+            }
+          ],
+          "first_gold_rank": 3
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc02_p060_00",
+              "source": "《教育心理学》.pdf",
+              "page": 60
+            },
+            {
+              "chunk_id": "doc01_p368_02",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 368
+            },
+            {
+              "chunk_id": "doc02_p061_00",
+              "source": "《教育心理学》.pdf",
+              "page": 61
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p391_01",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 391
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p317_00",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 317
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc02_p060_00",
+              "source": "《教育心理学》.pdf",
+              "page": 60
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p317_00",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 317
+            },
+            {
+              "chunk_id": "doc02_p057_00",
+              "source": "《教育心理学》.pdf",
+              "page": 57
+            },
+            {
+              "chunk_id": "doc02_p061_00",
+              "source": "《教育心理学》.pdf",
+              "page": 61
+            },
+            {
+              "chunk_id": "doc02_p059_01",
+              "source": "《教育心理学》.pdf",
+              "page": 59
+            }
+          ],
+          "first_gold_rank": 1
+        }
+      }
+    },
+    {
+      "id": "Q06",
+      "question": "刚开始练新技能，分散练习的次数、单次时长和间隔怎么安排？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc02_p130_00",
+              "source": "《教育心理学》.pdf",
+              "page": 130
+            },
+            {
+              "chunk_id": "doc02_p086_02",
+              "source": "《教育心理学》.pdf",
+              "page": 86
+            },
+            {
+              "chunk_id": "doc02_p129_02",
+              "source": "《教育心理学》.pdf",
+              "page": 129
+            },
+            {
+              "chunk_id": "doc05_p044_24",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 44
+            },
+            {
+              "chunk_id": "doc02_p215_02",
+              "source": "《教育心理学》.pdf",
+              "page": 215
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc02_p130_00",
+              "source": "《教育心理学》.pdf",
+              "page": 130
+            },
+            {
+              "chunk_id": "doc02_p129_02",
+              "source": "《教育心理学》.pdf",
+              "page": 129
+            },
+            {
+              "chunk_id": "doc05_p046_25",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 46
+            },
+            {
+              "chunk_id": "doc08_p099_01",
+              "source": "心理学与生活.pdf",
+              "page": 99
+            },
+            {
+              "chunk_id": "doc05_p115_49",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 115
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc02_p130_00",
+              "source": "《教育心理学》.pdf",
+              "page": 130
+            },
+            {
+              "chunk_id": "doc02_p129_02",
+              "source": "《教育心理学》.pdf",
+              "page": 129
+            },
+            {
+              "chunk_id": "doc05_p046_25",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 46
+            },
+            {
+              "chunk_id": "doc05_p115_49",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 115
+            },
+            {
+              "chunk_id": "doc02_p215_02",
+              "source": "《教育心理学》.pdf",
+              "page": 215
+            }
+          ],
+          "first_gold_rank": 1
+        }
+      }
+    },
+    {
+      "id": "Q07",
+      "question": "为什么不宜连续练习两门性质很接近的课？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc02_p130_00",
+              "source": "《教育心理学》.pdf",
+              "page": 130
+            },
+            {
+              "chunk_id": "doc02_p086_02",
+              "source": "《教育心理学》.pdf",
+              "page": 86
+            },
+            {
+              "chunk_id": "doc02_p058_02",
+              "source": "《教育心理学》.pdf",
+              "page": 58
+            },
+            {
+              "chunk_id": "doc02_p118_01",
+              "source": "《教育心理学》.pdf",
+              "page": 118
+            },
+            {
+              "chunk_id": "doc02_p215_02",
+              "source": "《教育心理学》.pdf",
+              "page": 215
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc02_p130_00",
+              "source": "《教育心理学》.pdf",
+              "page": 130
+            },
+            {
+              "chunk_id": "doc05_p080_36",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 80
+            },
+            {
+              "chunk_id": "doc02_p276_00",
+              "source": "《教育心理学》.pdf",
+              "page": 276
+            },
+            {
+              "chunk_id": "doc05_p053_28",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 53
+            },
+            {
+              "chunk_id": "doc02_p123_02",
+              "source": "《教育心理学》.pdf",
+              "page": 123
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc02_p130_00",
+              "source": "《教育心理学》.pdf",
+              "page": 130
+            },
+            {
+              "chunk_id": "doc02_p123_02",
+              "source": "《教育心理学》.pdf",
+              "page": 123
+            },
+            {
+              "chunk_id": "doc02_p118_01",
+              "source": "《教育心理学》.pdf",
+              "page": 118
+            },
+            {
+              "chunk_id": "doc02_p129_01",
+              "source": "《教育心理学》.pdf",
+              "page": 129
+            },
+            {
+              "chunk_id": "doc05_p053_28",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 53
+            }
+          ],
+          "first_gold_rank": 1
+        }
+      }
+    },
+    {
+      "id": "Q08",
+      "question": "《教育心理学》里，老师怎样利用外部奖励培养持续的学习动力？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc02_p060_00",
+              "source": "《教育心理学》.pdf",
+              "page": 60
+            },
+            {
+              "chunk_id": "doc02_p059_02",
+              "source": "《教育心理学》.pdf",
+              "page": 59
+            },
+            {
+              "chunk_id": "doc02_p056_00",
+              "source": "《教育心理学》.pdf",
+              "page": 56
+            },
+            {
+              "chunk_id": "doc02_p059_01",
+              "source": "《教育心理学》.pdf",
+              "page": 59
+            },
+            {
+              "chunk_id": "doc02_p008_03",
+              "source": "《教育心理学》.pdf",
+              "page": 8
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc02_p060_00",
+              "source": "《教育心理学》.pdf",
+              "page": 60
+            },
+            {
+              "chunk_id": "doc02_p059_02",
+              "source": "《教育心理学》.pdf",
+              "page": 59
+            },
+            {
+              "chunk_id": "doc02_p023_01",
+              "source": "《教育心理学》.pdf",
+              "page": 23
+            },
+            {
+              "chunk_id": "doc02_p059_01",
+              "source": "《教育心理学》.pdf",
+              "page": 59
+            },
+            {
+              "chunk_id": "doc02_p197_00",
+              "source": "《教育心理学》.pdf",
+              "page": 197
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc02_p060_00",
+              "source": "《教育心理学》.pdf",
+              "page": 60
+            },
+            {
+              "chunk_id": "doc02_p059_02",
+              "source": "《教育心理学》.pdf",
+              "page": 59
+            },
+            {
+              "chunk_id": "doc02_p059_01",
+              "source": "《教育心理学》.pdf",
+              "page": 59
+            },
+            {
+              "chunk_id": "doc02_p197_00",
+              "source": "《教育心理学》.pdf",
+              "page": 197
+            },
+            {
+              "chunk_id": "doc02_p056_00",
+              "source": "《教育心理学》.pdf",
+              "page": 56
+            }
+          ],
+          "first_gold_rank": 1
+        }
+      }
+    },
+    {
+      "id": "Q09",
+      "question": "未来时间透视的研究中，规划清晰的未来目标能缓解哪种不确定感？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc04_p004_03",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc04_p004_00",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc04_p003_00",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 3
+            },
+            {
+              "chunk_id": "doc04_p002_02",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 2
+            },
+            {
+              "chunk_id": "doc04_p003_02",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 3
+            }
+          ],
+          "first_gold_rank": 2
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc04_p004_00",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc04_p003_02",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 3
+            },
+            {
+              "chunk_id": "doc04_p003_00",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 3
+            },
+            {
+              "chunk_id": "doc04_p002_02",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 2
+            },
+            {
+              "chunk_id": "doc04_p004_03",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 4
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc04_p004_00",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc04_p004_03",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc04_p003_00",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 3
+            },
+            {
+              "chunk_id": "doc04_p003_02",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 3
+            },
+            {
+              "chunk_id": "doc04_p002_02",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 2
+            }
+          ],
+          "first_gold_rank": 1
+        }
+      }
+    },
+    {
+      "id": "Q10",
+      "question": "制定有助缓解焦虑的目标时，具体程度、难度和表达方式有哪些要求？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc04_p005_00",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 5
+            },
+            {
+              "chunk_id": "doc04_p004_02",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p383_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 383
+            },
+            {
+              "chunk_id": "doc01_p348_02",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 348
+            },
+            {
+              "chunk_id": "doc04_p007_00",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 7
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc04_p004_02",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc04_p005_00",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 5
+            },
+            {
+              "chunk_id": "doc04_p004_00",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc04_p001_00",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 1
+            },
+            {
+              "chunk_id": "doc04_p004_01",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 4
+            }
+          ],
+          "first_gold_rank": 2
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc04_p004_02",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc04_p005_00",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 5
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p340_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 340
+            },
+            {
+              "chunk_id": "doc04_p001_00",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 1
+            },
+            {
+              "chunk_id": "doc04_p004_01",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 4
+            }
+          ],
+          "first_gold_rank": 2
+        }
+      }
+    },
+    {
+      "id": "Q11",
+      "question": "未来时间透视除了规划，还包括对未来的哪两方面关注？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc04_p004_03",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc04_p002_02",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 2
+            },
+            {
+              "chunk_id": "doc04_p003_00",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 3
+            },
+            {
+              "chunk_id": "doc04_p003_02",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 3
+            },
+            {
+              "chunk_id": "doc04_p003_01",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 3
+            }
+          ],
+          "first_gold_rank": 3
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc04_p002_02",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 2
+            },
+            {
+              "chunk_id": "doc04_p003_02",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 3
+            },
+            {
+              "chunk_id": "doc04_p003_00",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 3
+            },
+            {
+              "chunk_id": "doc04_p004_00",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc04_p003_03",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 3
+            }
+          ],
+          "first_gold_rank": 3
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc04_p002_02",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 2
+            },
+            {
+              "chunk_id": "doc04_p003_02",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 3
+            },
+            {
+              "chunk_id": "doc04_p003_00",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 3
+            },
+            {
+              "chunk_id": "doc04_p004_03",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc04_p004_00",
+              "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+              "page": 4
+            }
+          ],
+          "first_gold_rank": 3
+        }
+      }
+    },
+    {
+      "id": "Q12",
+      "question": "喝茶做当下觉察练习时，入口和吞咽时分别注意什么？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc05_p031_20",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 31
+            },
+            {
+              "chunk_id": "doc05_p050_27",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 50
+            },
+            {
+              "chunk_id": "doc05_p034_21",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 34
+            },
+            {
+              "chunk_id": "doc05_p049_26",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 49
+            },
+            {
+              "chunk_id": "doc02_p071_00",
+              "source": "《教育心理学》.pdf",
+              "page": 71
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc05_p031_20",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 31
+            },
+            {
+              "chunk_id": "doc05_p034_21",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 34
+            },
+            {
+              "chunk_id": "doc05_p053_28",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 53
+            },
+            {
+              "chunk_id": "doc05_p041_23",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 41
+            },
+            {
+              "chunk_id": "doc05_p046_25",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 46
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc05_p031_20",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 31
+            },
+            {
+              "chunk_id": "doc05_p034_21",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 34
+            },
+            {
+              "chunk_id": "doc05_p050_27",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 50
+            },
+            {
+              "chunk_id": "doc05_p049_26",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 49
+            },
+            {
+              "chunk_id": "doc05_p046_25",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 46
+            }
+          ],
+          "first_gold_rank": 1
+        }
+      }
+    },
+    {
+      "id": "Q13",
+      "question": "着陆练习重新关注周围时，指南建议观察几样东西、听几种声音？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc05_p046_25",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 46
+            },
+            {
+              "chunk_id": "doc05_p041_23",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 41
+            },
+            {
+              "chunk_id": "doc05_p053_28",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 53
+            },
+            {
+              "chunk_id": "doc05_p123_52",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 123
+            },
+            {
+              "chunk_id": "doc05_p125_53",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 125
+            }
+          ],
+          "first_gold_rank": 2
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc05_p046_25",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 46
+            },
+            {
+              "chunk_id": "doc05_p041_23",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 41
+            },
+            {
+              "chunk_id": "doc05_p123_52",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 123
+            },
+            {
+              "chunk_id": "doc05_p053_28",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 53
+            },
+            {
+              "chunk_id": "doc05_p050_27",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 50
+            }
+          ],
+          "first_gold_rank": 2
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc05_p046_25",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 46
+            },
+            {
+              "chunk_id": "doc05_p041_23",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 41
+            },
+            {
+              "chunk_id": "doc05_p053_28",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 53
+            },
+            {
+              "chunk_id": "doc05_p123_52",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 123
+            },
+            {
+              "chunk_id": "doc05_p050_27",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 50
+            }
+          ],
+          "first_gold_rank": 2
+        }
+      }
+    },
+    {
+      "id": "Q14",
+      "question": "着陆练习结束时，慢慢呼吸后可以做什么身体动作？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc05_p046_25",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 46
+            },
+            {
+              "chunk_id": "doc05_p041_23",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 41
+            },
+            {
+              "chunk_id": "doc05_p050_27",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 50
+            },
+            {
+              "chunk_id": "doc05_p049_26",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 49
+            },
+            {
+              "chunk_id": "doc05_p123_52",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 123
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc05_p046_25",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 46
+            },
+            {
+              "chunk_id": "doc05_p041_23",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 41
+            },
+            {
+              "chunk_id": "doc05_p123_52",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 123
+            },
+            {
+              "chunk_id": "doc05_p050_27",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 50
+            },
+            {
+              "chunk_id": "doc05_p117_50",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 117
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc05_p046_25",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 46
+            },
+            {
+              "chunk_id": "doc05_p041_23",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 41
+            },
+            {
+              "chunk_id": "doc05_p050_27",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 50
+            },
+            {
+              "chunk_id": "doc05_p123_52",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 123
+            },
+            {
+              "chunk_id": "doc05_p049_26",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 49
+            }
+          ],
+          "first_gold_rank": 1
+        }
+      }
+    },
+    {
+      "id": "Q15",
+      "question": "注意到一个让人难过的想法或记忆后，解套练习建议怎么给它命名？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc05_p062_31",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 62
+            },
+            {
+              "chunk_id": "doc05_p069_33",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 69
+            },
+            {
+              "chunk_id": "doc05_p073_34",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 73
+            },
+            {
+              "chunk_id": "doc05_p066_32",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 66
+            },
+            {
+              "chunk_id": "doc05_p077_35",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 77
+            }
+          ],
+          "first_gold_rank": 3
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc05_p062_31",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 62
+            },
+            {
+              "chunk_id": "doc05_p066_32",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 66
+            },
+            {
+              "chunk_id": "doc05_p073_34",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 73
+            },
+            {
+              "chunk_id": "doc05_p069_33",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 69
+            },
+            {
+              "chunk_id": "doc05_p125_53",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 125
+            }
+          ],
+          "first_gold_rank": 3
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc05_p062_31",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 62
+            },
+            {
+              "chunk_id": "doc05_p066_32",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 66
+            },
+            {
+              "chunk_id": "doc05_p069_33",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 69
+            },
+            {
+              "chunk_id": "doc05_p073_34",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 73
+            },
+            {
+              "chunk_id": "doc05_p125_53",
+              "source": "压力之下，择要事为之：图解指南.pdf",
+              "page": 125
+            }
+          ],
+          "first_gold_rank": 4
+        }
+      }
+    },
+    {
+      "id": "Q16",
+      "question": "宿舍关系论文使用的诊断量表有哪些分项目？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc07_p003_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 3
+            },
+            {
+              "chunk_id": "doc07_p007_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 7
+            },
+            {
+              "chunk_id": "doc07_p005_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 5
+            },
+            {
+              "chunk_id": "doc07_p004_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc07_p006_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 6
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc07_p003_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 3
+            },
+            {
+              "chunk_id": "doc07_p004_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc07_p001_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 1
+            },
+            {
+              "chunk_id": "doc07_p007_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 7
+            },
+            {
+              "chunk_id": "doc07_p002_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 2
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc07_p003_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 3
+            },
+            {
+              "chunk_id": "doc07_p007_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 7
+            },
+            {
+              "chunk_id": "doc07_p005_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 5
+            },
+            {
+              "chunk_id": "doc07_p007_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 7
+            },
+            {
+              "chunk_id": "doc07_p006_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 6
+            }
+          ],
+          "first_gold_rank": 1
+        }
+      }
+    },
+    {
+      "id": "Q17",
+      "question": "调查的大学生中有多大比例存在不同程度的宿舍人际困扰？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc07_p005_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 5
+            },
+            {
+              "chunk_id": "doc07_p002_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 2
+            },
+            {
+              "chunk_id": "doc07_p007_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 7
+            },
+            {
+              "chunk_id": "doc07_p009_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 9
+            },
+            {
+              "chunk_id": "doc07_p008_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 8
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc07_p005_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 5
+            },
+            {
+              "chunk_id": "doc07_p007_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 7
+            },
+            {
+              "chunk_id": "doc07_p002_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 2
+            },
+            {
+              "chunk_id": "doc07_p001_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 1
+            },
+            {
+              "chunk_id": "doc07_p007_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 7
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc07_p005_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 5
+            },
+            {
+              "chunk_id": "doc07_p002_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 2
+            },
+            {
+              "chunk_id": "doc07_p007_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 7
+            },
+            {
+              "chunk_id": "doc07_p007_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 7
+            },
+            {
+              "chunk_id": "doc07_p009_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 9
+            }
+          ],
+          "first_gold_rank": 1
+        }
+      }
+    },
+    {
+      "id": "Q18",
+      "question": "该宿舍关系研究检出的心理问题中，阳性筛查比例最高的三项是什么？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc07_p008_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 8
+            },
+            {
+              "chunk_id": "doc07_p005_03",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 5
+            },
+            {
+              "chunk_id": "doc07_p001_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 1
+            },
+            {
+              "chunk_id": "doc07_p007_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 7
+            },
+            {
+              "chunk_id": "doc07_p006_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 6
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc07_p008_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 8
+            },
+            {
+              "chunk_id": "doc07_p005_03",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 5
+            },
+            {
+              "chunk_id": "doc07_p004_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc07_p007_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 7
+            },
+            {
+              "chunk_id": "doc07_p003_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 3
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc07_p008_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 8
+            },
+            {
+              "chunk_id": "doc07_p005_03",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 5
+            },
+            {
+              "chunk_id": "doc07_p007_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 7
+            },
+            {
+              "chunk_id": "doc07_p003_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 3
+            },
+            {
+              "chunk_id": "doc07_p002_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 2
+            }
+          ],
+          "first_gold_rank": 1
+        }
+      }
+    },
+    {
+      "id": "Q19",
+      "question": "整理观察记录时，研究者的个人期待造成的错误叫什么？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc08_p029_01",
+              "source": "心理学与生活.pdf",
+              "page": 29
+            },
+            {
+              "chunk_id": "doc08_p060_00",
+              "source": "心理学与生活.pdf",
+              "page": 60
+            },
+            {
+              "chunk_id": "doc08_p086_00",
+              "source": "心理学与生活.pdf",
+              "page": 86
+            },
+            {
+              "chunk_id": "doc08_p080_00",
+              "source": "心理学与生活.pdf",
+              "page": 80
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p408_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 408
+            }
+          ],
+          "first_gold_rank": 2
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc08_p060_00",
+              "source": "心理学与生活.pdf",
+              "page": 60
+            },
+            {
+              "chunk_id": "doc08_p078_00",
+              "source": "心理学与生活.pdf",
+              "page": 78
+            },
+            {
+              "chunk_id": "doc08_p083_00",
+              "source": "心理学与生活.pdf",
+              "page": 83
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p338_01",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 338
+            },
+            {
+              "chunk_id": "doc08_p078_01",
+              "source": "心理学与生活.pdf",
+              "page": 78
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc08_p060_00",
+              "source": "心理学与生活.pdf",
+              "page": 60
+            },
+            {
+              "chunk_id": "doc08_p078_01",
+              "source": "心理学与生活.pdf",
+              "page": 78
+            },
+            {
+              "chunk_id": "doc08_p029_01",
+              "source": "心理学与生活.pdf",
+              "page": 29
+            },
+            {
+              "chunk_id": "doc08_p078_00",
+              "source": "心理学与生活.pdf",
+              "page": 78
+            },
+            {
+              "chunk_id": "doc08_p081_00",
+              "source": "心理学与生活.pdf",
+              "page": 81
+            }
+          ],
+          "first_gold_rank": 1
+        }
+      }
+    },
+    {
+      "id": "Q20",
+      "question": "为什么音叉发出的纯音与现实中的许多声音不同？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc08_p200_00",
+              "source": "心理学与生活.pdf",
+              "page": 200
+            },
+            {
+              "chunk_id": "doc01_p221_02",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 221
+            },
+            {
+              "chunk_id": "doc01_p224_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 224
+            },
+            {
+              "chunk_id": "doc01_p232_03",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 232
+            },
+            {
+              "chunk_id": "doc01_p226_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 226
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc08_p200_00",
+              "source": "心理学与生活.pdf",
+              "page": 200
+            },
+            {
+              "chunk_id": "doc01_p224_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 224
+            },
+            {
+              "chunk_id": "doc01_p225_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 225
+            },
+            {
+              "chunk_id": "doc01_p221_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 221
+            },
+            {
+              "chunk_id": "doc01_p221_02",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 221
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc08_p200_00",
+              "source": "心理学与生活.pdf",
+              "page": 200
+            },
+            {
+              "chunk_id": "doc01_p224_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 224
+            },
+            {
+              "chunk_id": "doc01_p221_02",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 221
+            },
+            {
+              "chunk_id": "doc01_p225_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 225
+            },
+            {
+              "chunk_id": "doc01_p226_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 226
+            }
+          ],
+          "first_gold_rank": 1
+        }
+      }
+    },
+    {
+      "id": "Q21",
+      "question": "在皮亚杰阶段论的批评中，实验任务太难会造成什么误判？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p200_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 200
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p128_01",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 128
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p128_02",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 128
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p208_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 208
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p127_02",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 127
+            }
+          ],
+          "first_gold_rank": null
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p126_00",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 126
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p208_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 208
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p208_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 208
+            },
+            {
+              "chunk_id": "doc02_p157_00",
+              "source": "《教育心理学》.pdf",
+              "page": 157
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p453_00",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 453
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p208_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 208
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p208_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 208
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p126_00",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 126
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p128_01",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 128
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p128_02",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 128
+            }
+          ],
+          "first_gold_rank": 3
+        }
+      }
+    },
+    {
+      "id": "Q22",
+      "question": "新生儿还不会说话时，会用哪些行为作为社会交流信号？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p170_00",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 170
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p228_01",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 228
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p170_01",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 170
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p238_02",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 238
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p171_02",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 171
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p170_00",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 170
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p324_01",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 324
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p228_00",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 228
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p171_01",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 171
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p326_00",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 326
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p170_00",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 170
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p171_01",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 171
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p220_01",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 220
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p228_01",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 228
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p170_01",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 170
+            }
+          ],
+          "first_gold_rank": 1
+        }
+      }
+    },
+    {
+      "id": "Q23",
+      "question": "视崖实验里母亲怎样从两边呼唤婴儿？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p059_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 59
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p059_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 59
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p062_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 62
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p062_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 62
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p210_01",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 210
+            }
+          ],
+          "first_gold_rank": 2
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p059_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 59
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p059_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 59
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p210_01",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 210
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p062_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 62
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p210_02",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 210
+            }
+          ],
+          "first_gold_rank": 2
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p059_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 59
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p059_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 59
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p062_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 62
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p210_01",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 210
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p062_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 62
+            }
+          ],
+          "first_gold_rank": 2
+        }
+      }
+    },
+    {
+      "id": "Q24",
+      "question": "罗森塔尔告诉学生白鼠更聪明，老鼠真是事先按能力挑选的吗？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p146_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 146
+            },
+            {
+              "chunk_id": "doc08_p066_02",
+              "source": "心理学与生活.pdf",
+              "page": 66
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p041_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 41
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p038_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 38
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p359_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 359
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p146_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 146
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p146_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 146
+            },
+            {
+              "chunk_id": "doc02_p253_01",
+              "source": "《教育心理学》.pdf",
+              "page": 253
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p151_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 151
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p374_02",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 374
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p146_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 146
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p146_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 146
+            },
+            {
+              "chunk_id": "doc08_p066_02",
+              "source": "心理学与生活.pdf",
+              "page": 66
+            },
+            {
+              "chunk_id": "doc01_p010_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 10
+            },
+            {
+              "chunk_id": "doc08_p066_01",
+              "source": "心理学与生活.pdf",
+              "page": 66
+            }
+          ],
+          "first_gold_rank": 1
+        }
+      }
+    },
+    {
+      "id": "Q25",
+      "question": "从众研究里，内控倾向者与外控倾向者相比如何看待多数人的判断？",
+      "kind": "answerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p286_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 286
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p283_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 283
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p284_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 284
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p287_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 287
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p290_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 290
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p286_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 286
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p283_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 283
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p285_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 285
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p291_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 291
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p290_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 290
+            }
+          ],
+          "first_gold_rank": 1
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p286_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 286
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p283_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 283
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p285_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 285
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p290_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 290
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p287_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 287
+            }
+          ],
+          "first_gold_rank": 1
+        }
+      }
+    },
+    {
+      "id": "Q26",
+      "question": "明天学校心理咨询中心还有几个预约余号？",
+      "kind": "unanswerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p306_00",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 306
+            },
+            {
+              "chunk_id": "doc07_p004_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc08_p047_01",
+              "source": "心理学与生活.pdf",
+              "page": 47
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p658_00",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 658
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p020_00",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 20
+            }
+          ],
+          "first_gold_rank": null
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc02_p263_00",
+              "source": "《教育心理学》.pdf",
+              "page": 263
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p372_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 372
+            },
+            {
+              "chunk_id": "doc02_p263_01",
+              "source": "《教育心理学》.pdf",
+              "page": 263
+            },
+            {
+              "chunk_id": "doc01_p372_00",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 372
+            },
+            {
+              "chunk_id": "doc08_p297_00",
+              "source": "心理学与生活.pdf",
+              "page": 297
+            }
+          ],
+          "first_gold_rank": null
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p329_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 329
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p306_00",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 306
+            },
+            {
+              "chunk_id": "doc02_p263_00",
+              "source": "《教育心理学》.pdf",
+              "page": 263
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p372_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 372
+            },
+            {
+              "chunk_id": "doc07_p004_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 4
+            }
+          ],
+          "first_gold_rank": null
+        }
+      }
+    },
+    {
+      "id": "Q27",
+      "question": "我们宿舍今晚十点的报修工单编号是多少？",
+      "kind": "unanswerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc07_p004_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc07_p004_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p004_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc07_p003_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 3
+            },
+            {
+              "chunk_id": "doc07_p004_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 4
+            }
+          ],
+          "first_gold_rank": null
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc07_p001_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 1
+            },
+            {
+              "chunk_id": "doc07_p009_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 9
+            },
+            {
+              "chunk_id": "doc07_p008_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 8
+            },
+            {
+              "chunk_id": "doc07_p009_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 9
+            },
+            {
+              "chunk_id": "doc07_p003_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 3
+            }
+          ],
+          "first_gold_rank": null
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc07_p004_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc07_p004_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc07_p003_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 3
+            },
+            {
+              "chunk_id": "doc07_p007_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 7
+            },
+            {
+              "chunk_id": "doc07_p005_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 5
+            }
+          ],
+          "first_gold_rank": null
+        }
+      }
+    },
+    {
+      "id": "Q28",
+      "question": "学校规定本学期心理委员培训的补考具体是几月几日？",
+      "kind": "unanswerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p124_00",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 124
+            },
+            {
+              "chunk_id": "doc08_p016_01",
+              "source": "心理学与生活.pdf",
+              "page": 16
+            },
+            {
+              "chunk_id": "doc02_p020_01",
+              "source": "《教育心理学》.pdf",
+              "page": 20
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p225_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 225
+            },
+            {
+              "chunk_id": "doc01_p029_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 29
+            }
+          ],
+          "first_gold_rank": null
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc02_p130_02",
+              "source": "《教育心理学》.pdf",
+              "page": 130
+            },
+            {
+              "chunk_id": "doc07_p008_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 8
+            },
+            {
+              "chunk_id": "doc02_p227_01",
+              "source": "《教育心理学》.pdf",
+              "page": 227
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p313_00",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 313
+            },
+            {
+              "chunk_id": "doc08_p006_00",
+              "source": "心理学与生活.pdf",
+              "page": 6
+            }
+          ],
+          "first_gold_rank": null
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p613_01",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 613
+            },
+            {
+              "chunk_id": "doc02_p020_01",
+              "source": "《教育心理学》.pdf",
+              "page": 20
+            },
+            {
+              "chunk_id": "doc02_p013_02",
+              "source": "《教育心理学》.pdf",
+              "page": 13
+            },
+            {
+              "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p124_00",
+              "source": "发展心理学(林崇德).pdf",
+              "page": 124
+            },
+            {
+              "chunk_id": "doc02_p130_02",
+              "source": "《教育心理学》.pdf",
+              "page": 130
+            }
+          ],
+          "first_gold_rank": null
+        }
+      }
+    },
+    {
+      "id": "Q29",
+      "question": "主校区图书馆今晚各楼层还有多少空座？",
+      "kind": "unanswerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc07_p004_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc07_p004_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc07_p004_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc07_p003_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 3
+            },
+            {
+              "chunk_id": "doc07_p009_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 9
+            }
+          ],
+          "first_gold_rank": null
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p174_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 174
+            },
+            {
+              "chunk_id": "doc01_p138_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 138
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p225_01",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 225
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p004_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc02_p113_02",
+              "source": "《教育心理学》.pdf",
+              "page": 113
+            }
+          ],
+          "first_gold_rank": null
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc02_p235_00",
+              "source": "《教育心理学》.pdf",
+              "page": 235
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p174_00",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 174
+            },
+            {
+              "chunk_id": "doc07_p004_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc01_p138_01",
+              "source": "《实验心理学》杨治良.pdf",
+              "page": 138
+            },
+            {
+              "chunk_id": "doc07_p004_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 4
+            }
+          ],
+          "first_gold_rank": null
+        }
+      }
+    },
+    {
+      "id": "Q30",
+      "question": "下周学校宿舍调解专线的值班老师姓名和分机号各是什么？",
+      "kind": "unanswerable",
+      "modes": {
+        "dense": {
+          "candidates": [
+            {
+              "chunk_id": "doc07_p004_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc07_p004_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p143_02",
+              "source": "改变心理学的40项研究.pdf",
+              "page": 143
+            },
+            {
+              "chunk_id": "doc07_p004_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc07_p009_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 9
+            }
+          ],
+          "first_gold_rank": null
+        },
+        "bm25": {
+          "candidates": [
+            {
+              "chunk_id": "doc07_p008_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 8
+            },
+            {
+              "chunk_id": "doc07_p002_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 2
+            },
+            {
+              "chunk_id": "doc07_p001_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 1
+            },
+            {
+              "chunk_id": "doc07_p008_03",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 8
+            },
+            {
+              "chunk_id": "doc07_p009_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 9
+            }
+          ],
+          "first_gold_rank": null
+        },
+        "hybrid": {
+          "candidates": [
+            {
+              "chunk_id": "doc07_p004_00",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc07_p004_01",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 4
+            },
+            {
+              "chunk_id": "doc07_p008_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 8
+            },
+            {
+              "chunk_id": "doc07_p008_03",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 8
+            },
+            {
+              "chunk_id": "doc07_p009_02",
+              "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+              "page": 9
+            }
+          ],
+          "first_gold_rank": null
+        }
+      }
+    }
+  ]
+}

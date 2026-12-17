@@ -1,0 +1,3 @@
+FAIL | 浏览器批量上传 | 500 服务器返回非 JSON 响应
+PASS | 浏览器管理员上传 | web-single.txt READY 1
+PASS | 学生浏览器检索并回查上传内容 | web-single.txt

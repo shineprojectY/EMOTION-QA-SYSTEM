@@ -1,0 +1,20 @@
+PASS | student 登录 | student
+PASS | admin 登录 | admin
+PASS | 未登录上传 | 401
+PASS | 学生上传 | 403
+PASS | 管理员导入 | READY
+PASS | 学生资料列表 | add_1f9fc8310c40bbf677d6ceae3145df2f
+PASS | 重复上传 | 1
+PASS | 同名异文 | 409
+PASS | dense 命中新资料 | OK
+PASS | hybrid 命中新资料 | OK
+PASS | qa 命中新资料 | OK
+PASS | 引用回查 TXT | 200
+PASS | 历史引用快照 | 1
+PASS | 历史按用户隔离 | 0
+PASS | XYZ987654 | INSUFFICIENT_EVIDENCE
+FAIL | 宿舍沟通咨询今天还有几个预约余号？ | OK
+PASS | 生成故障保留证据 | ANSWER_UNAVAILABLE
+PASS | 失败资料对学生隐藏 | FAILED
+PASS | 修复文件后重试 | READY
+PASS | 新进程回读 MySQL 历史及引用 | 6

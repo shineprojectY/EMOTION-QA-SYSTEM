@@ -1,0 +1,21 @@
+文档                                              页数    块数  切法
+seed.txt                                         1     1  逐页切
+合计                                               1     1
+[*] 向量化 1 块（后端 hash）…
+    1/12026-12-16 21:46:15,056 [WARNING][__setup_ts_by_request]: failed to get mvccTs from milvus server, use client-side ts instead (query_iterator.py:308)
+2026-12-16 21:46:15,063 [WARNING][__setup_ts_by_request]: failed to get mvccTs from milvus server, use client-side ts instead (query_iterator.py:308)
+2026-12-16 21:46:15,065 [WARNING][__setup_ts_by_request]: failed to get mvccTs from milvus server, use client-side ts instead (query_iterator.py:308)
+2026-12-16 21:46:15,067 [WARNING][__setup_ts_by_request]: failed to get mvccTs from milvus server, use client-side ts instead (query_iterator.py:308)
+2026-12-16 21:46:15,504 [WARNING][__setup_ts_by_request]: failed to get mvccTs from milvus server, use client-side ts instead (query_iterator.py:308)
+2026-12-16 21:46:15,506 [WARNING][__setup_ts_by_request]: failed to get mvccTs from milvus server, use client-side ts instead (query_iterator.py:308)
+
+[*] 向量化 0.0s，维度 1024
+[+] 集合已建：kb_chunks（索引 AUTOINDEX / COSINE）
+[*] 写入 3.1s
+[OK] 实体数 1（应等于 1）｜总耗时 3.6s
+[追加] new.txt：1 块
+[跳过] new.txt 已存在
+PASS | 增量导入与重复导入 | {'doc_id': 'add_11f8ad13b4f875d3482479fb6936683d', 'page_count': 1, 'chunk_count': 1}
+PASS | dense | OK
+PASS | hybrid | OK
+PASS | qa | ANSWER_UNAVAILABLE

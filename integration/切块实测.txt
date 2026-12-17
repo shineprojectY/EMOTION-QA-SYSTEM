@@ -1,0 +1,17 @@
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+文档                                              页数    块数  切法
+《实验心理学》杨治良.pdf                                 377  1048  逐页切
+《教育心理学》.pdf                                    285   801  逐页切
+亲密关系第5版（美）罗兰·米勒.pdf                            445     1  合并后切
+从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf                   7    30  逐页切
+压力之下，择要事为之：图解指南.pdf                            133    56  合并后切
+发展心理学(林崇德).pdf                                 661     0  合并后切
+大学生宿舍人际关系对心理健康的影响及干预策略.pdf                      10    37  逐页切
+心理学与生活.pdf                                     347   603  逐页切
+改变心理学的40项研究.pdf                                450     0  合并后切
+合计                                            2715  2576
+
+[--dry-run] 只切块，不连库。

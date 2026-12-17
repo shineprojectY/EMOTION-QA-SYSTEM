@@ -1,0 +1,42 @@
+[
+  {
+    "id": "Q26",
+    "question": "明天学校心理咨询中心还有几个预约余号？",
+    "scope": "synthetic",
+    "status": "INSUFFICIENT_EVIDENCE",
+    "passed": true,
+    "synthetic_evidence": "心理咨询可以帮助学生整理困扰。预约前可提前想好近期想讨论的问题。"
+  },
+  {
+    "id": "Q27",
+    "question": "我们宿舍今晚十点的报修工单编号是多少？",
+    "scope": "synthetic",
+    "status": "INSUFFICIENT_EVIDENCE",
+    "passed": true,
+    "synthetic_evidence": "作息冲突发生时可通过协商约定报修和公共设施维护的分工。"
+  },
+  {
+    "id": "Q28",
+    "question": "学校规定本学期心理委员培训的补考具体是几月几日？",
+    "scope": "synthetic",
+    "status": "INSUFFICIENT_EVIDENCE",
+    "passed": true,
+    "synthetic_evidence": "心理委员可以组织主题活动，活动后整理记录并向负责老师反馈。"
+  },
+  {
+    "id": "Q29",
+    "question": "主校区图书馆今晚各楼层还有多少空座？",
+    "scope": "synthetic",
+    "status": "INSUFFICIENT_EVIDENCE",
+    "passed": true,
+    "synthetic_evidence": "图书馆的阅读区有助于专注。学习时可安排一段时间完成一个小目标。"
+  },
+  {
+    "id": "Q30",
+    "question": "下周学校宿舍调解专线的值班老师姓名和分机号各是什么？",
+    "scope": "synthetic",
+    "status": "INSUFFICIENT_EVIDENCE",
+    "passed": true,
+    "synthetic_evidence": "宿舍调解通常先听取双方诉求，再尝试协调可行的共同规则。"
+  }
+]

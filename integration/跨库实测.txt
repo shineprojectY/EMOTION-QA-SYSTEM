@@ -1,0 +1,2 @@
+PASS | HTTP 上传 → MySQL 登记 → Milvus Lite 检索 → 原文 → MySQL 引用回读
+add_5dda13006cc65b90038d6d2f4710ae65 add_5dda13006cc65b90038d6d2f4710ae65_p001_00 {'dense': 1, 'bm25': 1}

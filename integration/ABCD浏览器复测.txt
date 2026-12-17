@@ -1,0 +1,4 @@
+PASS | 浏览器批量上传两份文件 | web-accept.txt, web-second.txt
+PASS | 浏览器管理员上传 | web-single.txt READY 1
+PASS | 浏览器下载原件并逐字核对
+PASS | 学生浏览器检索并回查上传内容 | web-single.txt

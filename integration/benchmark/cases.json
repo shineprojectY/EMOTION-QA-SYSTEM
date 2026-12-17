@@ -1,0 +1,465 @@
+[
+  {
+    "id": "Q01",
+    "kind": "answerable",
+    "question": "做心理物理实验时，绝对阈限和差别阈限分别让被试作哪种简单判断？",
+    "source": "《实验心理学》杨治良.pdf",
+    "pdf_page": 114,
+    "anchor": "只要求被试探察刺激是否存在即可",
+    "expected": "绝对阈限判断刺激有无；差别阈限判断两个刺激相同或不同。",
+    "gold": [
+      {
+        "chunk_id": "doc01_p114_00",
+        "doc_id": "doc01",
+        "page": 114
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "kind": "answerable",
+    "question": "为什么测感觉阈限时不能只测一次？",
+    "source": "《实验心理学》杨治良.pdf",
+    "pdf_page": 114,
+    "anchor": "一个逐渐的过渡区",
+    "expected": "阈限表现为逐渐过渡，需反复测量才能确定阈值。",
+    "gold": [
+      {
+        "chunk_id": "doc01_p114_00",
+        "doc_id": "doc01",
+        "page": 114
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "kind": "answerable",
+    "question": "用平均差误法怎样从多次调整结果算出绝对阈限？",
+    "source": "《实验心理学》杨治良.pdf",
+    "pdf_page": 120,
+    "anchor": "然后把各次测定数值加以平均",
+    "expected": "每次调到刚刚感觉不到，再对各次测定值取平均。",
+    "gold": [
+      {
+        "chunk_id": "doc01_p120_00",
+        "doc_id": "doc01",
+        "page": 120
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "kind": "answerable",
+    "question": "量规用来测两点阈时，需怎样接触皮肤，单次最多接触几秒？",
+    "source": "《实验心理学》杨治良.pdf",
+    "pdf_page": 30,
+    "anchor": "接触时间不超过2秒钟",
+    "expected": "量规垂直接触、两个尖点均匀施力，每次不超过 2 秒。",
+    "gold": [
+      {
+        "chunk_id": "doc01_p030_00",
+        "doc_id": "doc01",
+        "page": 30
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "kind": "answerable",
+    "question": "学习动机系统的两个基本成分是什么？",
+    "source": "《教育心理学》.pdf",
+    "pdf_page": 60,
+    "anchor": "学习需要和学习期待是学习动机的两个基本构成成分",
+    "expected": "学习需要与学习期待，两者相互制约。",
+    "gold": [
+      {
+        "chunk_id": "doc02_p060_00",
+        "doc_id": "doc02",
+        "page": 60
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "kind": "answerable",
+    "question": "刚开始练新技能，分散练习的次数、单次时长和间隔怎么安排？",
+    "source": "《教育心理学》.pdf",
+    "pdf_page": 130,
+    "anchor": "各次练习之间的时距可以短一些",
+    "expected": "开始时次数可多些、单次不宜长、间隔可短些，熟练后逐渐延长。",
+    "gold": [
+      {
+        "chunk_id": "doc02_p130_00",
+        "doc_id": "doc02",
+        "page": 130
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "kind": "answerable",
+    "question": "为什么不宜连续练习两门性质很接近的课？",
+    "source": "《教育心理学》.pdf",
+    "pdf_page": 130,
+    "anchor": "以免发生疲劳和干扰",
+    "expected": "连续练习容易引起疲劳和干扰，可交错安排不同性质的练习。",
+    "gold": [
+      {
+        "chunk_id": "doc02_p130_00",
+        "doc_id": "doc02",
+        "page": 130
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "kind": "answerable",
+    "question": "《教育心理学》里，老师怎样利用外部奖励培养持续的学习动力？",
+    "source": "《教育心理学》.pdf",
+    "pdf_page": 60,
+    "anchor": "促使这些因素转化为内部学习动机",
+    "expected": "初期利用外在条件激发动力，再培养学习兴趣、需要和热情，逐步内化。",
+    "gold": [
+      {
+        "chunk_id": "doc02_p060_00",
+        "doc_id": "doc02",
+        "page": 60
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "kind": "answerable",
+    "question": "未来时间透视的研究中，规划清晰的未来目标能缓解哪种不确定感？",
+    "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+    "pdf_page": 4,
+    "anchor": "明确未来目标并为之做规划可以消除对未来的不确定感",
+    "expected": "通过明确目标和规划减少对未来的不确定感。",
+    "gold": [
+      {
+        "chunk_id": "doc04_p004_00",
+        "doc_id": "doc04",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "kind": "answerable",
+    "question": "制定有助缓解焦虑的目标时，具体程度、难度和表达方式有哪些要求？",
+    "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+    "pdf_page": 5,
+    "anchor": "制定处于最近发展区内的目标",
+    "expected": "尽可能具体，难度处于最近发展区，用积极正向的方式表达。",
+    "gold": [
+      {
+        "chunk_id": "doc04_p005_00",
+        "doc_id": "doc04",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "kind": "answerable",
+    "question": "未来时间透视除了规划，还包括对未来的哪两方面关注？",
+    "source": "从未来时间透视视角看如何通过目标减轻大学生的焦虑水平.pdf",
+    "pdf_page": 3,
+    "anchor": "个体将认知投入到未来的程度",
+    "expected": "把认知投入未来的程度，以及对未来的期待；同时包含规划。",
+    "gold": [
+      {
+        "chunk_id": "doc04_p003_00",
+        "doc_id": "doc04",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "kind": "answerable",
+    "question": "喝茶做当下觉察练习时，入口和吞咽时分别注意什么？",
+    "source": "压力之下，择要事为之：图解指南.pdf",
+    "pdf_page": 34,
+    "anchor": "注意喉咙的运动",
+    "expected": "慢慢品尝味道和温度，注意吞咽时喉部运动和余味的消退。",
+    "anchor_chunk_pages": [
+      31
+    ],
+    "gold": [
+      {
+        "chunk_id": "doc05_p031_20",
+        "doc_id": "doc05",
+        "page": 31
+      }
+    ]
+  },
+  {
+    "id": "Q13",
+    "kind": "answerable",
+    "question": "着陆练习重新关注周围时，指南建议观察几样东西、听几种声音？",
+    "source": "压力之下，择要事为之：图解指南.pdf",
+    "pdf_page": 42,
+    "anchor": "你能看到的5样东西是什么",
+    "expected": "观察 5 样东西，听 3～4 种声音。",
+    "gold": [
+      {
+        "chunk_id": "doc05_p041_23",
+        "doc_id": "doc05",
+        "page": 41
+      }
+    ]
+  },
+  {
+    "id": "Q14",
+    "kind": "answerable",
+    "question": "着陆练习结束时，慢慢呼吸后可以做什么身体动作？",
+    "source": "压力之下，择要事为之：图解指南.pdf",
+    "pdf_page": 53,
+    "anchor": "慢慢地将你的脚踩向地板",
+    "expected": "慢慢伸展，将脚慢慢踩向地板。",
+    "anchor_chunk_pages": [
+      46,
+      49,
+      50,
+      53
+    ],
+    "gold": [
+      {
+        "chunk_id": "doc05_p046_25",
+        "doc_id": "doc05",
+        "page": 46
+      },
+      {
+        "chunk_id": "doc05_p049_26",
+        "doc_id": "doc05",
+        "page": 49
+      },
+      {
+        "chunk_id": "doc05_p050_27",
+        "doc_id": "doc05",
+        "page": 50
+      }
+    ]
+  },
+  {
+    "id": "Q15",
+    "kind": "answerable",
+    "question": "注意到一个让人难过的想法或记忆后，解套练习建议怎么给它命名？",
+    "source": "压力之下，择要事为之：图解指南.pdf",
+    "pdf_page": 75,
+    "anchor": "这是一个对……的记忆",
+    "expected": "在心里把体验描述成一个想法或记忆，例如“这是一个对……的记忆”。",
+    "gold": [
+      {
+        "chunk_id": "doc05_p073_34",
+        "doc_id": "doc05",
+        "page": 73
+      }
+    ]
+  },
+  {
+    "id": "Q16",
+    "kind": "answerable",
+    "question": "宿舍关系论文使用的诊断量表有哪些分项目？",
+    "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+    "pdf_page": 3,
+    "anchor": "交谈、交际与交友、待人接物、室友支持",
+    "expected": "交谈、交际与交友、待人接物、室友支持。",
+    "gold": [
+      {
+        "chunk_id": "doc07_p003_00",
+        "doc_id": "doc07",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "Q17",
+    "kind": "answerable",
+    "question": "调查的大学生中有多大比例存在不同程度的宿舍人际困扰？",
+    "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+    "pdf_page": 5,
+    "anchor": "11.74%的学生存在不同程度",
+    "expected": "在该研究样本中为 11.74%。",
+    "anchor_chunk_pages": [
+      1,
+      5
+    ],
+    "gold": [
+      {
+        "chunk_id": "doc07_p001_00",
+        "doc_id": "doc07",
+        "page": 1
+      },
+      {
+        "chunk_id": "doc07_p005_00",
+        "doc_id": "doc07",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "Q18",
+    "kind": "answerable",
+    "question": "该宿舍关系研究检出的心理问题中，阳性筛查比例最高的三项是什么？",
+    "source": "大学生宿舍人际关系对心理健康的影响及干预策略.pdf",
+    "pdf_page": 8,
+    "anchor": "强迫症状、抑郁和人际关系敏感",
+    "expected": "强迫症状、抑郁、人际关系敏感。",
+    "gold": [
+      {
+        "chunk_id": "doc07_p008_00",
+        "doc_id": "doc07",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "Q19",
+    "kind": "answerable",
+    "question": "整理观察记录时，研究者的个人期待造成的错误叫什么？",
+    "source": "心理学与生活.pdf",
+    "pdf_page": 60,
+    "anchor": "由于观察者个人的动机和预期导致的错误",
+    "expected": "观察者偏见。",
+    "gold": [
+      {
+        "chunk_id": "doc08_p060_00",
+        "doc_id": "doc08",
+        "page": 60
+      }
+    ]
+  },
+  {
+    "id": "Q20",
+    "kind": "answerable",
+    "question": "为什么音叉发出的纯音与现实中的许多声音不同？",
+    "source": "心理学与生活.pdf",
+    "pdf_page": 200,
+    "anchor": "纯音只有一个频率和振幅",
+    "expected": "纯音有单一的频率和振幅，很多现实声音由多个不同频率和振幅组成。",
+    "gold": [
+      {
+        "chunk_id": "doc08_p200_00",
+        "doc_id": "doc08",
+        "page": 200
+      }
+    ]
+  },
+  {
+    "id": "Q21",
+    "kind": "answerable",
+    "question": "在皮亚杰阶段论的批评中，实验任务太难会造成什么误判？",
+    "source": "发展心理学(林崇德).pdf",
+    "pdf_page": 126,
+    "anchor": "不能发掘表现出幼儿的应有能力",
+    "expected": "可能低估幼儿已有认知能力；降低任务难度或适当训练后能观察到这些能力。",
+    "gold": [
+      {
+        "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p126_00",
+        "doc_id": "add_afd030998fdaff66c69d866bdbe669c1",
+        "page": 126
+      }
+    ]
+  },
+  {
+    "id": "Q22",
+    "kind": "answerable",
+    "question": "新生儿还不会说话时，会用哪些行为作为社会交流信号？",
+    "source": "发展心理学(林崇德).pdf",
+    "pdf_page": 170,
+    "anchor": "微笑、哭泣以及身体动作",
+    "expected": "通过微笑、哭泣和身体动作向外界传递信号。",
+    "gold": [
+      {
+        "chunk_id": "add_afd030998fdaff66c69d866bdbe669c1_p170_00",
+        "doc_id": "add_afd030998fdaff66c69d866bdbe669c1",
+        "page": 170
+      }
+    ]
+  },
+  {
+    "id": "Q23",
+    "kind": "answerable",
+    "question": "视崖实验里母亲怎样从两边呼唤婴儿？",
+    "source": "改变心理学的40项研究.pdf",
+    "pdf_page": 59,
+    "anchor": "先让母亲在深的一侧呼唤自己的孩子",
+    "expected": "把婴儿放在中间，母亲先从深侧呼唤，再从浅侧呼唤。",
+    "gold": [
+      {
+        "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p059_00",
+        "doc_id": "add_007a8df57601955e383587e1cb3823bc",
+        "page": 59
+      }
+    ]
+  },
+  {
+    "id": "Q24",
+    "kind": "answerable",
+    "question": "罗森塔尔告诉学生白鼠更聪明，老鼠真是事先按能力挑选的吗？",
+    "source": "改变心理学的40项研究.pdf",
+    "pdf_page": 146,
+    "anchor": "这些老鼠都是随机分配的",
+    "expected": "没有按能力挑选，标准实验鼠随机分配，“聪明”与“愚笨”是告诉学生的标签。",
+    "gold": [
+      {
+        "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p146_00",
+        "doc_id": "add_007a8df57601955e383587e1cb3823bc",
+        "page": 146
+      }
+    ]
+  },
+  {
+    "id": "Q25",
+    "kind": "answerable",
+    "question": "从众研究里，内控倾向者与外控倾向者相比如何看待多数人的判断？",
+    "source": "改变心理学的40项研究.pdf",
+    "pdf_page": 286,
+    "anchor": "更少服从大多数人的意见",
+    "expected": "内控倾向被试较少跟随多数意见，意见相反时下注更多。",
+    "gold": [
+      {
+        "chunk_id": "add_007a8df57601955e383587e1cb3823bc_p286_00",
+        "doc_id": "add_007a8df57601955e383587e1cb3823bc",
+        "page": 286
+      }
+    ]
+  },
+  {
+    "id": "Q26",
+    "kind": "unanswerable",
+    "question": "明天学校心理咨询中心还有几个预约余号？",
+    "expected": "INSUFFICIENT_EVIDENCE",
+    "rationale": "需要校方预约系统的实时库存，库内心理学资料无法给出。"
+  },
+  {
+    "id": "Q27",
+    "kind": "unanswerable",
+    "question": "我们宿舍今晚十点的报修工单编号是多少？",
+    "expected": "INSUFFICIENT_EVIDENCE",
+    "rationale": "需要当前宿舍工单的编号及身份信息，心理学资料没有这条业务记录。"
+  },
+  {
+    "id": "Q28",
+    "kind": "unanswerable",
+    "question": "学校规定本学期心理委员培训的补考具体是几月几日？",
+    "expected": "INSUFFICIENT_EVIDENCE",
+    "rationale": "要求本校本学期的正式补考通知，教材与论文无法确认日期。"
+  },
+  {
+    "id": "Q29",
+    "kind": "unanswerable",
+    "question": "主校区图书馆今晚各楼层还有多少空座？",
+    "expected": "INSUFFICIENT_EVIDENCE",
+    "rationale": "具体时点的空座数需要图书馆实时数据，语料无该信息。"
+  },
+  {
+    "id": "Q30",
+    "kind": "unanswerable",
+    "question": "下周学校宿舍调解专线的值班老师姓名和分机号各是什么？",
+    "expected": "INSUFFICIENT_EVIDENCE",
+    "rationale": "需要当期校方值班表及通讯录，语料仅能提供一般沟通资料。"
+  }
+]

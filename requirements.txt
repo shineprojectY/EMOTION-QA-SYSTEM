@@ -1,0 +1,11 @@
+# Milvus 演示所需依赖
+pymilvus>=3.0.0          # Milvus 客户端（同时支持 Lite 与 Standalone）
+pymupdf>=1.24.0          # PDF 抽取文本
+python-dotenv>=1.0.0     # 读 .env
+numpy>=1.26
+
+# 可选：本地向量化（不走 API 时安装）
+# sentence-transformers>=2.7.0
+
+openai>=1.0
+filelock>=3.0

@@ -1,0 +1,11 @@
+文档                                              页数    块数  切法
+seed.txt                                         1     0  逐页切
+合计                                               1     0
+[*] 向量化 0 块（后端 hash）…
+Traceback (most recent call last):
+  File "/Users/yxj/Desktop/emotion-qa-system-main/integration/lite_check.py", line 18, in <module>
+    build_kb.build()
+  File "/Users/yxj/Desktop/emotion-qa-system-main/build_kb.py", line 203, in build
+    print(f"\n[*] 向量化 {time.time() - t1:.1f}s，维度 {len(rows[0]['dense'])}")
+                                                      ~~~~^^^
+IndexError: list index out of range
